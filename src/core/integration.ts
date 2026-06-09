@@ -28,7 +28,7 @@ export default class Integration extends NoDeltaIntegrationFlow<IntegrationModel
     return [];
   }
 
-  async sendData(item: IntegrationModel): Promise<IntegrationMessageReturn> {
+  async sendData(item: IntegrationModel, _uuid: string): Promise<IntegrationMessageReturn> {
     /**
      * Send item in the target system and return a message to the monitoring
      */
